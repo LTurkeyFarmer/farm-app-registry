@@ -18,10 +18,10 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Repo | https://github.com/LTurkeyFarmer/todolist |
 | Status | **Planning** — spec agreed, hosting not yet chosen, nothing deployed |
 | Live address | None yet |
-| Hosting | Proposed: Firebase (Google Cloud) — project not yet created |
+| Hosting | Firebase free Spark plan (no billing) — project not yet created |
 | Sign-in | Google sign-in for owner and worker (decided Dec 2026). Not yet set up |
 | Sign-in client ID stored in | N/A until hosting is set up |
 | Scopes / permissions | N/A yet (Google sign-in would need basic profile only) |
 | Expires | Nothing yet |
-| Data lives in | Nothing stored yet. Proposed: Firestore (jobs) + Cloud Storage for Firebase (voice notes) |
+| Data lives in | Nothing stored yet. Planned: Firestore only (jobs and voice notes) |
 | Handover | `docs/HANDOVER.md` and `CLAUDE.md` in the app repo |
