@@ -16,12 +16,12 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Field | Value |
 |---|---|
 | Repo | https://github.com/LTurkeyFarmer/todolist |
-| Status | **Planning** — spec agreed, hosting not yet chosen, nothing deployed |
-| Live address | None yet |
-| Hosting | Firebase free Spark plan (no billing) — project not yet created |
-| Sign-in | Google sign-in for owner and worker (decided Dec 2026). Not yet set up |
-| Sign-in client ID stored in | N/A until hosting is set up |
-| Scopes / permissions | N/A yet (Google sign-in would need basic profile only) |
-| Expires | Nothing yet |
-| Data lives in | Nothing stored yet. Planned: Firestore only (jobs and voice notes) |
+| Status | **Built, not live** — waiting on owner setup (`docs/SETUP.md` in the app repo) |
+| Live address | https://lturkeyfarmer.github.io/todolist/ (once GitHub Pages is enabled) |
+| Hosting | Site: GitHub Pages from `LTurkeyFarmer/todolist`. Backend: Firebase project name `farm-jobs`, ID `farm-jobs-5e468`, number not yet recorded — free Spark plan, no billing |
+| Sign-in | Google (Firebase Authentication) for owner and workers; project owned by the farm's Google account |
+| Sign-in client ID stored in | Firebase web config in `src/config.js` (app repo); OAuth client managed by Firebase in Google Cloud project `farm-jobs-5e468` |
+| Scopes / permissions | openid, email, profile only |
+| Expires | Nothing known |
+| Data lives in | Firestore, project `farm-jobs-5e468` (intended location europe-west2, London) — jobs and voice notes |
 | Handover | `docs/HANDOVER.md` and `CLAUDE.md` in the app repo |
