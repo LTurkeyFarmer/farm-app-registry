@@ -18,7 +18,7 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Repo | https://github.com/LTurkeyFarmer/todolist |
 | Status | **Built, not live** — waiting on owner setup (`docs/SETUP.md` in the app repo) |
 | Live address | https://lturkeyfarmer.github.io/todolist/ (once GitHub Pages is enabled) |
-| Hosting | Site: GitHub Pages from `LTurkeyFarmer/todolist`. Backend: Firebase project name `farm-jobs`, ID `farm-jobs-5e468`, number not yet recorded — free Spark plan, no billing |
+| Hosting | Site: GitHub Pages from `LTurkeyFarmer/todolist`. Backend: Firebase project name `farm-jobs`, ID `farm-jobs-5e468`, number `109183196037` — free Spark plan, no billing |
 | Sign-in | Google (Firebase Authentication) for owner and workers; project owned by the farm's Google account |
 | Sign-in client ID stored in | Firebase web config in `src/config.js` (app repo); OAuth client managed by Firebase in Google Cloud project `farm-jobs-5e468` |
 | Scopes / permissions | openid, email, profile only |
