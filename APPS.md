@@ -19,7 +19,7 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Status | **Planning** — spec agreed, hosting not yet chosen, nothing deployed |
 | Live address | None yet |
 | Hosting | Proposed: Firebase (Google Cloud) — project not yet created |
-| Sign-in | Proposed: Google sign-in for owner; worker uses personal link + 4-digit PIN. Not yet confirmed |
+| Sign-in | Google sign-in for owner and worker (decided Dec 2026). Not yet set up |
 | Sign-in client ID stored in | N/A until hosting is set up |
 | Scopes / permissions | N/A yet (Google sign-in would need basic profile only) |
 | Expires | Nothing yet |
