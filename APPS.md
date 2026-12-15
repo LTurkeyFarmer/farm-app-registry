@@ -20,7 +20,7 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Live address | https://lturkeyfarmer.github.io/todolist/ (once GitHub Pages is enabled) |
 | Hosting | Site: GitHub Pages from `LTurkeyFarmer/todolist`. Backend: Firebase project name `farm-jobs`, ID `farm-jobs-5e468`, number `109183196037` — free Spark plan, no billing |
 | Sign-in | Google (Firebase Authentication) for owner and workers; project owned by the farm's Google account |
-| Sign-in client ID stored in | Firebase web config in `src/config.js` (app repo); OAuth client managed by Firebase in Google Cloud project `farm-jobs-5e468` |
+| Sign-in client ID stored in | `src/config.js` in the app repo (Firebase web config + `GOOGLE_CLIENT_ID`); OAuth client "Web client (auto created by Google Service)" in Google Cloud project `farm-jobs-5e468`, authorised origin https://lturkeyfarmer.github.io |
 | Scopes / permissions | openid, email, profile only |
 | Expires | Nothing known |
 | Data lives in | Firestore, project `farm-jobs-5e468` (intended location europe-west2, London) — jobs and voice notes |
