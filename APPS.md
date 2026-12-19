@@ -37,11 +37,11 @@ Replaces the WhatsApp group; can also import a WhatsApp chat export as a fallbac
 | Field | Value |
 |---|---|
 | Repo | https://github.com/LTurkeyFarmer/turkey-collection |
-| Status | Built, not live (19 Dec 2026) — waiting for its Firebase project; demo works at the live address + `?demo` |
+| Status | Built, setting up (19 Dec 2026) — Firebase project created and config added; Google client ID and Pages still to do; demo at the live address + `?demo` |
 | Live address | https://lturkeyfarmer.github.io/turkey-collection/ (once GitHub Pages is enabled) |
-| Hosting | Site: GitHub Pages from `LTurkeyFarmer/turkey-collection`. Backend: its **own** Firebase project (separate from Farm Jobs) — name/ID/number to be filled in once created; free Spark plan, no billing |
+| Hosting | Site: GitHub Pages from `LTurkeyFarmer/turkey-collection`. Backend: its **own** Firebase project (separate from Farm Jobs), ID `turkey-collection-5f783`, number `481172829238` — free Spark plan, no billing |
 | Sign-in | Google (Firebase Authentication) for owner and staff (roles: admin / check-in / pickup); project to be owned by the farm's Google account |
-| Sign-in client ID stored in | `src/config.js` in the app repo (Firebase web config + `GOOGLE_CLIENT_ID`); OAuth client "Web client (auto created by Google Service)" in the project's Google Cloud project, authorised origin https://lturkeyfarmer.github.io |
+| Sign-in client ID stored in | `src/config.js` in the app repo (Firebase web config + `GOOGLE_CLIENT_ID`); OAuth client "Web client (auto created by Google Service)" in Google Cloud project `turkey-collection-5f783`, authorised origin https://lturkeyfarmer.github.io |
 | Scopes / permissions | openid, email, profile only |
 | Expires | Nothing known |
 | Data lives in | Firestore in the app's Firebase project (europe-west2, London) — customer list (names, addresses, box numbers) and check-in log |
