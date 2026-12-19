@@ -37,7 +37,7 @@ Replaces the WhatsApp group; can also import a WhatsApp chat export as a fallbac
 | Field | Value |
 |---|---|
 | Repo | https://github.com/LTurkeyFarmer/turkey-collection |
-| Status | Built, setting up (19 Dec 2026) — Firebase project created and config added; Google client ID and Pages still to do; demo at the live address + `?demo` |
+| Status | Built, setting up (19 Dec 2026) — Firebase project, web config and Google client ID added; GitHub Pages and real-device test still to do; demo at the live address + `?demo` |
 | Live address | https://lturkeyfarmer.github.io/turkey-collection/ (once GitHub Pages is enabled) |
 | Hosting | Site: GitHub Pages from `LTurkeyFarmer/turkey-collection`. Backend: its **own** Firebase project (separate from Farm Jobs), ID `turkey-collection-5f783`, number `481172829238` — free Spark plan, no billing |
 | Sign-in | Google (Firebase Authentication) for owner and staff (roles: admin / check-in / pickup); project to be owned by the farm's Google account |
