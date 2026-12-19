@@ -10,7 +10,7 @@ Prestige Power registry (`PrestigeLtd/app-registry`). Farm apps go **here**.
 - Record anything that expires with its date.
 
 ## Current state
-- Apps: Farm Jobs (`LTurkeyFarmer/todolist`) — planning stage.
+- Apps: Farm Jobs (`LTurkeyFarmer/todolist`) — live in test mode; Turkey Collection (`LTurkeyFarmer/turkey-collection`) — built, awaiting Firebase setup (Dec 2026).
 
 ## Open items
 - Consider an "if the owner is unavailable" file once any app is live and staff depend on it.

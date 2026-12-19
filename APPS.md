@@ -25,3 +25,24 @@ worker's "today" list; the worker sees only today's jobs (with optional voice no
 | Expires | Nothing known |
 | Data lives in | Firestore, project `farm-jobs-5e468` (intended location europe-west2, London) — jobs and voice notes |
 | Handover | `docs/HANDOVER.md` and `CLAUDE.md` in the app repo |
+
+---
+
+## Turkey Collection (repo: `LTurkeyFarmer/turkey-collection`)
+
+Collection-day app for the Christmas turkey pickup: check-in at the gate sends each car (vehicle marker + boxes)
+to a pickup queue on an iPad; admin dashboard shows boxes collected/remaining, spares, extras and pickup timings.
+Replaces the WhatsApp group; can also import a WhatsApp chat export as a fallback.
+
+| Field | Value |
+|---|---|
+| Repo | https://github.com/LTurkeyFarmer/turkey-collection |
+| Status | Built, not live (19 Dec 2026) — waiting for its Firebase project; demo works at the live address + `?demo` |
+| Live address | https://lturkeyfarmer.github.io/turkey-collection/ (once GitHub Pages is enabled) |
+| Hosting | Site: GitHub Pages from `LTurkeyFarmer/turkey-collection`. Backend: its **own** Firebase project (separate from Farm Jobs) — name/ID/number to be filled in once created; free Spark plan, no billing |
+| Sign-in | Google (Firebase Authentication) for owner and staff (roles: admin / check-in / pickup); project to be owned by the farm's Google account |
+| Sign-in client ID stored in | `src/config.js` in the app repo (Firebase web config + `GOOGLE_CLIENT_ID`); OAuth client "Web client (auto created by Google Service)" in the project's Google Cloud project, authorised origin https://lturkeyfarmer.github.io |
+| Scopes / permissions | openid, email, profile only |
+| Expires | Nothing known |
+| Data lives in | Firestore in the app's Firebase project (europe-west2, London) — customer list (names, addresses, box numbers) and check-in log |
+| Handover | `CLAUDE.md`, `docs/HANDOVER.md`, `docs/SETUP.md` in the app repo |
